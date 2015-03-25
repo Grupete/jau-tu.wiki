@@ -16,3 +16,6 @@ Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras 
 
 ## Wikis
 * [Clojure_Programming/Concepts](https://en.wikibooks.org/wiki/Clojure_Programming/Concepts)
+
+## Vídeos
+* [Full Disclojure](https://vimeo.com/channels/fulldisclojure/page:1)
