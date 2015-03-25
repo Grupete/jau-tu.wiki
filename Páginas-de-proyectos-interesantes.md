@@ -8,5 +8,4 @@ Infographics, Mapping, Statistics...
 * [Jim Vallandingham](http://vallandingham.me/vis/)
 * [storymap](http://storymap.knightlab.com/)
 
-## Clojure People
-* [dosync.  Página de David Nolen](https://swannodette.github.io/)
+
