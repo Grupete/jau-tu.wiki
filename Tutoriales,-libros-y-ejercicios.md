@@ -11,7 +11,7 @@ Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras 
 * [CLOJURE for the BRAVE and TRUE](http://www.braveclojure.com/)
 
 ## Libros
-* [Repositorio del libro Clojure Programming (Chas Emerick et all)](https://github.com/clojurebook/ClojureProgramming)
+* [Repositorio del libro Clojure Programming (Chas Emerick et al)](https://github.com/clojurebook/ClojureProgramming)
 
 ## Ejercicios
 * [4clojure. Página de problemas a resolver con clojure](https://www.4clojure.com/problems)    
