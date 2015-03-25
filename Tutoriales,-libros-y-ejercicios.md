@@ -1,5 +1,7 @@
 Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras cosas
 
+# Sobre Clojure
+
 ## Documentación
 * [Clojure's Core Library](http://clojuredocs.org/core-library)
 * [Fundamental library of the Clojure language](https://clojure.github.io/clojure/clojure.core-api.html#clojure.core/+)
@@ -23,3 +25,8 @@ Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras 
 
 ## Vídeos
 * [Full Disclojure](https://vimeo.com/channels/fulldisclojure/page:1)
+
+# Otras cosas
+
+## RegEx
+* [Regular Expresions. Quick Reference](http://www.autohotkey.com/docs/misc/RegEx-QuickRef.htm)
