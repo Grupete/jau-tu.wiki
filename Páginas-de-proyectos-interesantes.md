@@ -3,10 +3,6 @@ Esta página pretende funcionar a modo de archivo para guardar páginas que nos 
 ## Clojure
 * [dosync página de David Nolen](https://swannodette.github.io/)
 
-## Tutoriales y ejercicios
-* [4clojure. Página de problemas a resolver con clojure](https://www.4clojure.com/problems)    
-
-
 
 ## Data Visualization
 Infographics, Mapping, Statistics...
