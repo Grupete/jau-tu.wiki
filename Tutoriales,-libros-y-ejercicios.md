@@ -9,6 +9,7 @@ Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras 
 * [Clojure. Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html#IO)
 * [Learning Clojure through the REPL](http://www.lurklurk.org/clj_repl/clj_repl.html)
 * [CLOJURE for the BRAVE and TRUE](http://www.braveclojure.com/)
+* [dosync.  Página de David Nolen](https://swannodette.github.io/)
 
 ## Libros
 * [Repositorio del libro Clojure Programming (Chas Emerick et al.)](https://github.com/clojurebook/ClojureProgramming)
