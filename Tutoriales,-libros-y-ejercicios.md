@@ -30,3 +30,4 @@ Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras 
 
 ## RegEx
 * [Regular Expresions. Quick Reference](http://www.autohotkey.com/docs/misc/RegEx-QuickRef.htm)
+* [Documentación sobre RegEx](https://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html)
