@@ -1,7 +1,7 @@
 Esta página pretende funcionar a modo de archivo para guardar páginas que nos parezcan interesantes.
 
 ## Clojure
-* [dosync página de David Nolen](https://swannodette.github.io/)
+* [dosync.  Página de David Nolen](https://swannodette.github.io/)
 
 
 ## Data Visualization
