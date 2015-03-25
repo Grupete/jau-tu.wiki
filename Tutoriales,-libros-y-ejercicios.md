@@ -1,0 +1,18 @@
+Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras cosas
+
+## Documentación
+* [Clojure's Core Library](http://clojuredocs.org/core-library)
+* [Fundamental library of the Clojure language](https://clojure.github.io/clojure/clojure.core-api.html#clojure.core/+)
+* [Try Clojure. Clojure RELP online](http://www.tryclj.com/)
+
+## Tutoriales
+* [Clojure. Functional Programming for the JVM](http://java.ociweb.com/mark/clojure/article.html#IO)
+* [Learning Clojure through the REPL](http://www.lurklurk.org/clj_repl/clj_repl.html)
+* [CLOJURE for the BRAVE and TRUE](http://www.braveclojure.com/)
+
+## Ejercicios
+* [4clojure. Página de problemas a resolver con clojure](https://www.4clojure.com/problems)    
+* [Project Euler. Página de problemas de programación/matemáticos para resolver con cualquier lenguaje](https://projecteuler.net/)
+
+## Wikis
+* [Clojure_Programming/Concepts](https://en.wikibooks.org/wiki/Clojure_Programming/Concepts)
