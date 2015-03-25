@@ -10,6 +10,9 @@ Tutoriales, wikis, libros, ejercicios, vídeos... para aprender Clojure y otras 
 * [Learning Clojure through the REPL](http://www.lurklurk.org/clj_repl/clj_repl.html)
 * [CLOJURE for the BRAVE and TRUE](http://www.braveclojure.com/)
 
+## Libros
+* [Repositorio del libro Clojure Programming de ](https://github.com/clojurebook/ClojureProgramming)
+
 ## Ejercicios
 * [4clojure. Página de problemas a resolver con clojure](https://www.4clojure.com/problems)    
 * [Project Euler. Página de problemas de programación/matemáticos para resolver con cualquier lenguaje](https://projecteuler.net/)
