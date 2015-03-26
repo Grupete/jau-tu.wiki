@@ -1,5 +1,9 @@
 Esta página pretende funcionar a modo de archivo para guardar páginas que nos parezcan interesantes.
 
+## Data feeds 
+(datos en internet consultables mediante urls)
+* The Star Wars API http://swapi.co/
+
 ## Data Visualization
 Infographics, Mapping, Statistics...
 * [flowingdata.com](http://flowingdata.com/)
