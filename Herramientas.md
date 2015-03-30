@@ -1,4 +1,4 @@
-[crossclj](http://crossclj.info/) Herramienta para explorar el universo interconectado de clojure
+* [crossclj](http://crossclj.info/) Herramienta para explorar el universo interconectado de clojure
 
 ## Librerías
 * [Rhizome. Librería para visualización de grafos y estructuras en árbol](https://github.com/ztellman/rhizome)
