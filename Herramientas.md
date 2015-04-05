@@ -1,3 +1,4 @@
+* [Gorilla-repl](http://gorilla-repl.org/index.html) Esto mola mucho
 * [crossclj](http://crossclj.info/) Herramienta para explorar el universo interconectado de clojure
 * [Open Sound Control](http://opensoundcontrol.org/introduction-osc)
 * [Big-O Algorithm Complexity Cheat Sheet ](http://bigocheatsheet.com/)
